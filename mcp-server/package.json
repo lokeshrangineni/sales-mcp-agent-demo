@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "name": "fakestore-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for FakeStore API",
+  "main": "index.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
